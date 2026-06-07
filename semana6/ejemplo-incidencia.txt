@@ -1,0 +1,5 @@
+{
+  "tipo": "Recolección de residuos",
+  "descripcion": "Los vecinos reportan que la basura no ha sido recogida en la calle principal desde hace tres días, generando malos olores y riesgo sanitario."
+}
+
